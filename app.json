@@ -1,0 +1,10 @@
+{
+  "name": "VenturePilot AI",
+  "description": "AI-powered Startup Blueprint Generator using IBM Granite, RAG, and ChromaDB.",
+  "version": "1.0.0",
+  "author": "Vidisha Gote",
+  "framework": "Streamlit",
+  "language": "Python",
+  "cloud": "IBM Cloud",
+  "ai_model": "IBM Granite (watsonx.ai)"
+}
